@@ -13,7 +13,8 @@ The objective of this project is to automatically identify sentiment from movie 
 
 📂 Dataset
 
-Source: IMDb Movie Reviews Dataset
+Source: [IMDb Movie Reviews Dataset]
+(https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews)
 
 Total Reviews: 50,000
 
